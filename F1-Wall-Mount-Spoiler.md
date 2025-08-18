@@ -30,7 +30,9 @@ I looked for existing CAD models on the internet but couldn't find exactly what 
 Spoiler CADDing Process
 </p>
 
-The design process involved taking the original spoiler model and modifying it to include a wall mount mechanism. This allows the spoiler to function as both a decorative piece and a practical shelf for small items on a desk.
+I took the original spoiler model and modifying it to include a wall mount mechanism. This allows the spoiler to function as both a decorative piece and a practical shelf for small items on a desk. 
+
+Keeping the original design theme - the 'triangles' on the back also double has an adjustable screw mount. You also have the option to attach the model to the wall using glue dots or double sided tape
 
 ***
 
