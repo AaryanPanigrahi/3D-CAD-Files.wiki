@@ -25,7 +25,7 @@ I looked for existing CAD models on the internet but couldn't find exactly what 
 ## CAD Design Process
 
 <p align="center">
-  <img src="https://github.com/AaryanPanigrahi/3D-CAD-Files/blob/main/F1%20Wall%20Mount%20Spoiler/Spoiler%20CADDing%20Process.gif" width="400">
+  <img src="https://github.com/AaryanPanigrahi/3D-CAD-Files/blob/main/F1%20Wall%20Mount%20Spoiler/Media/Spoiler%20CADDing%20Process.gif" width="400">
 <br>
 Spoiler CADDing Process
 </p>
@@ -39,12 +39,16 @@ Keeping the original design theme - the 'triangles' on the back also double has 
 ## Final Result
 
 <p align="center">
-  <img src="[PLACEHOLDER - Final Printed Spoiler Image]" width="300">
-<br>
-Final Printed F1 Wall Mount Spoiler
+  <img src="https://github.com/AaryanPanigrahi/3D-CAD-Files/blob/main/F1%20Wall%20Mount%20Spoiler/Media/Front%20View.jpg" width="300">
+  <br>
+  Front View of Printed F1 Wall Mount Spoiler
 </p>
 
-*Image will be added once the printing is completed.*
+<p align="center">
+  <img src="https://github.com/AaryanPanigrahi/3D-CAD-Files/blob/main/F1%20Wall%20Mount%20Spoiler/Media/Bottom%20View.jpg" width="300">
+  <br>
+  Bottom View of Printed F1 Wall Mount Spoiler
+</p>
 
 ***
 
