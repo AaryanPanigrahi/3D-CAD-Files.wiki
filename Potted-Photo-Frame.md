@@ -1,19 +1,22 @@
-Frame
-https://www.printables.com/model/146825-tiny-photo-frame/files
+# Potted Photo Frame
 
-Pot
-https://www.printables.com/model/225151-modern-geometric-succulent-plant-pot/files
+Base Models:  
+- Frame: [Tiny Photo Frame](https://www.printables.com/model/146825-tiny-photo-frame/files)  
+- Pot: [Modern Geometric Succulent Plant Pot](https://www.printables.com/model/225151-modern-geometric-succulent-plant-pot/files)
 
+Purpose:  
+Created a small photo frame combining love for plants and memories for parents. Dad likes plants, mom likes words of affirmation (hidden letter inside).
 
-Can use as a small photo frame to put 'planted' somewhere. eg Wanted to make a small photoframe for parents. Dad likes plants and memories, combination of both. Mom likes words of affirmation - wrote a letter (hidden). 
+Design:  
+Modified base portrait-only frame to add potting option. Designed two models for portrait and landscape orientations.
 
-Saw model (above) and decided to modify it for this purpose
+Visuals:  
+- [Landscape](https://github.com/AaryanPanigrahi/3D-CAD-Files/blob/main/Potted%20Photo%20Frame/Media/Photo%20Frame%20(Landscape).png)  
+- [Portrait](https://github.com/AaryanPanigrahi/3D-CAD-Files/blob/main/Potted%20Photo%20Frame/Media/Photo%20Frame%20(Portrait).png)  
 
-Also, noticed design only had option for Portaits.
-Added another 
+Final Prints:  
+- [Front View](https://github.com/AaryanPanigrahi/3D-CAD-Files/blob/main/Potted%20Photo%20Frame/Media/Front%20View.jpg)  
+- [Right View](https://github.com/AaryanPanigrahi/3D-CAD-Files/blob/main/Potted%20Photo%20Frame/Media/Right%20View.jpg)  
 
-
-Final Pictures
-https://github.com/AaryanPanigrahi/3D-CAD-Files/blob/main/Potted%20Photo%20Frame/Media/Front%20View.jpg
-
-https://github.com/AaryanPanigrahi/3D-CAD-Files/blob/main/Potted%20Photo%20Frame/Media/Right%20View.jpg
+Files:  
+[Download here](https://github.com/AaryanPanigrahi/3D-CAD-Files/tree/main/Potted%20Photo%20Frame)
